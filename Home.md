@@ -1,10 +1,9 @@
 * (1) - fix bugs
-*   - non-muting drums
+   - non-muting drums
 * (3) - fix performance issues
-*   - reduce events amount (using calculation of delta since last frame - buffer)
+   - reduce events amount (using calculation of delta since last frame - buffer)
 * (1) - add instruments
-*  (now we have drums(kick/snare), monosynth, bassline)
-*  we can add samples
+  (now we have drums(kick/snare), monosynth, bassline) - we can add samples
 * (3) - add visual effects to server
 * (2) - server uses x-axis value as octave/filter/modulation (and y for volume, already implemented)
 * (2) - improve UI on the client side (fullscreen cam + overlay for status and type of instrument)
