@@ -5,10 +5,8 @@
 (1) - add instruments
  (now we have drums(kick/snare), monosynth, bassline)
  we can add samples
-
 (3) - add visual effects to server
 (2) - server uses x-axis value as octave/filter/modulation (and y for volume, already implemented)
-
 (2) - improve UI on the client side (fullscreen cam + overlay for status and type of instrument)
 (3) - bind different melody patterns to different stikies colors (2 for server, 1 for client)
 (4) - change a song from demo-preset to something famous
