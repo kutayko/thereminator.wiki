@@ -1,7 +1,7 @@
 * (1) - fix bugs
    - non-muting drums [#16](https://github.com/FooVio/thereminator/issues/16)
 * (3) - fix performance issues
-   - reduce events amount (using calculation of delta since last frame - buffer)
+   - reduce events amount (using calculation of delta since last frame - buffer) [#17](https://github.com/FooVio/thereminator/issues/17)
 * (1) - add instruments
   (now we have drums(kick/snare), monosynth, bassline) - we can add samples
 * (3) - add visual effects to server
