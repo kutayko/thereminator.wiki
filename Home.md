@@ -1,5 +1,5 @@
-* (1) - fix bugs [#16](https://github.com/FooVio/thereminator/issues/16)
-   - non-muting drums
+* (1) - fix bugs
+   - non-muting drums [#16](https://github.com/FooVio/thereminator/issues/16)
 * (3) - fix performance issues
    - reduce events amount (using calculation of delta since last frame - buffer)
 * (1) - add instruments
