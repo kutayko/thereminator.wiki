@@ -1,4 +1,4 @@
-* (1) - fix bugs PR#16
+* (1) - fix bugs [#16](https://github.com/FooVio/thereminator/issues/16)
    - non-muting drums
 * (3) - fix performance issues
    - reduce events amount (using calculation of delta since last frame - buffer)
